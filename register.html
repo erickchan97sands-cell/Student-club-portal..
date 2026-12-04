@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration - Kabarak University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kabarak University</h1>
+    <p>Student Club Portal - Learn, Lead, Grow Together</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="clubs.html">Available Clubs</a>
+    <a href="register.html">Register</a>
+</nav>
+
+<main>
+    <h2>Student Registration Form</h2>
+    <p>Fill in this form to join your preferred club at Kabarak University. All fields are required.</p>
+
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="regno">Registration Number:</label><br>
+        <input type="text" id="regno" name="regno" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <label for="course">Course:</label><br>
+        <select id="course" name="course">
+            <option>ICT</option>
+            <option>Business</option>
+            <option>Engineering</option>
+            <option>Education</option>
+            <option>Health Sciences</option>
+        </select><br><br>
+
+        <label for="club">Preferred Club:</label><br>
+        <select id="club" name="club">
+            <option>ICT and Programming Club</option>
+            <option>Robotics and Innovation Club</option>
+            <option>Environmental Conservation Club</option>
+            <option>Business and Entrepreneurship Club</option>
+        </select><br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" id="coding" name="interest" value="Coding">
+        <label for="coding">Coding</label><br>
+        <input type="checkbox" id="robotics" name="interest" value="Robotics">
+        <label for="robotics">Robotics</label><br>
+        <input type="checkbox" id="environment" name="interest" value="Environment">
+        <label for="environment">Environment</label><br>
+        <input type="checkbox" id="business" name="interest" value="Business">
+        <label for="business">Business</label><br><br>
+
+        <label for="info">Additional Information:</label><br>
+        <textarea id="info" name="info" rows="4" cols="40" placeholder="Tell us why you want to join..."></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear Form">
+    </form>
+</main>
+
+<footer>
+    <p>Kabarak University | Nakuru, Kenya</p>
+    <p>Contact Us: clubs@kabarak.ac.ke | Tel: 0700 000 000</p>
+    <p>Designed by: Nyabando Erick Nyabuto | Reg No: CIT/N/1323/05/26</p>
+    <p>&copy; 2026 Kabarak University Student Club Portal</p>
+</footer>
+
+</body>
+</html>
